@@ -1,0 +1,10 @@
+[default]
+name=Default
+runtime=host
+config-opts=
+run-opts=
+prefix=/home/kattyg/.cache/gnome-builder/install/University.wiki/host
+app-id=
+postbuild=
+prebuild=
+default=true
